@@ -1,4 +1,4 @@
-# Simulating-and-Detecting-windows-PowerShell-Event
+# Day 1 Simulating-and-Detecting-windows-PowerShell-Event
 
 **Project Overview**
 
